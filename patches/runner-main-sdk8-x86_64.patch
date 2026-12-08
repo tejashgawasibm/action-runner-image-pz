@@ -16,7 +16,7 @@ index 5613d3c2..b78cdb6d 100644
    <!-- Set TRACE/DEBUG vars -->
    <PropertyGroup>
 diff --git a/src/Misc/externals.sh b/src/Misc/externals.sh
-index ccb4e7c9..5a91204d 100755
+index b7c2f425..e7ab8cde 100755
 --- a/src/Misc/externals.sh
 +++ b/src/Misc/externals.sh
 @@ -172,3 +172,11 @@ fi
@@ -292,7 +292,7 @@ index d2cb1906..f561827b 100644
      }
  }
 diff --git a/src/Test/Test.csproj b/src/Test/Test.csproj
-index e4ce9293..3c66fbbf 100644
+index 8b9f28b5..cadcbf22 100644
 --- a/src/Test/Test.csproj
 +++ b/src/Test/Test.csproj
 @@ -2,6 +2,10 @@
@@ -375,4 +375,4 @@ index 056a312e..3f9a3679 100644
          <Exec Command="%22$(DesktopMSBuild)%22 Runner.Service/Windows/RunnerService.csproj /p:Configuration=$(BUILDCONFIG) /p:PackageRuntime=$(PackageRuntime) /p:OutputPath=%22$(MSBuildProjectDirectory)/../_layout/bin%22" ConsoleToMSBuild="true" Condition="'$(PackageRuntime)' == 'win-x64' Or '$(PackageRuntime)' == 'win-x86' Or '$(PackageRuntime)' == 'win-arm64'" />
      </Target>
  
-# From upstream commit: 59540b3eb0fc69115cf94026fb3e68786b49af02
+# From upstream commit: 34c96b712197f3952e87e3c45135824c8d3b96ab
